@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  
+  <rect width="512" height="512" rx="110" fill="#FFFFFF" />
+
+  
+  <g fill="#FDB813" stroke="#FDB813" stroke-width="2.5" stroke-linejoin="round">
+    
+    <polygon transform="translate(184, 134) scale(0.95)" points="0,-22 5.6,-7.7 20.9,-6.8 9.0,2.9 12.9,17.8 0,9.5 -12.9,17.8 -9.0,2.9 -20.9,-6.8 -5.6,-7.7" />
+    
+    <polygon transform="translate(256, 125) scale(1.18)" points="0,-22 5.6,-7.7 20.9,-6.8 9.0,2.9 12.9,17.8 0,9.5 -12.9,17.8 -9.0,2.9 -20.9,-6.8 -5.6,-7.7" />
+    
+    <polygon transform="translate(328, 134) scale(0.95)" points="0,-22 5.6,-7.7 20.9,-6.8 9.0,2.9 12.9,17.8 0,9.5 -12.9,17.8 -9.0,2.9 -20.9,-6.8 -5.6,-7.7" />
+  </g>
+
+  
+  <polygon points="94,174 256,172.2 418,174 256,175.8" fill="#0F172A" />
+
+  
+  <text x="256" y="234" text-anchor="middle" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-weight="bold" font-size="64" letter-spacing="5" fill="#0A0A0A">WARKOP</text>
+  <text x="256" y="274" text-anchor="middle" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-weight="bold" font-size="33" letter-spacing="8" fill="#0A0A0A">KENANGA</text>
+
+  
+  <path d="M 256,298 C 266,298 270,307 265,316 C 261,323 257,328 256,331 C 255,328 251,323 247,316 C 242,307 246,298 256,298 Z" fill="#FDB813" />
+
+  
+  <g id="motif-kiri">
+    
+    <path d="M 243,301 C 212,285 152,312 96,284 C 102,314 124,330 152,330 C 182,330 212,314 243,301 Z" fill="#FDB813" />
+    
+    <path d="M 232,310 C 204,324 176,334 146,334 C 156,348 168,355 180,357 C 192,335 210,318 232,310 Z" fill="#FDB813" />
+    
+    <path d="M 236,319 C 208,312 190,330 176,356 C 163,380 146,393 128,394 C 148,394 176,380 202,356 C 218,341 230,328 236,319 Z" fill="#7AB800" />
+    
+    <path d="M 244,324 C 235,338 220,354 204,368 C 180,388 154,396 128,394 C 164,415 212,408 236,382 C 253,363 254,340 244,324 Z" fill="#7AB800" />
+  </g>
+
+  
+  <use href="#motif-kiri" transform="translate(512, 0) scale(-1, 1)" />
+</svg>
